@@ -1,0 +1,5 @@
+cluster,segment_name,customer_count,avg_recency,avg_frequency,avg_monetary,avg_avg_monetary,total_revenue,revenue_share_pct
+0,Segment 0,278,13.65,14.81,547.61,37.41,152235.82,22.61
+1,Segment 1,226,41.56,12.99,697.06,54.56,157534.61,23.39
+2,At Risk,166,49.33,10.08,363.56,36.72,60350.58,8.96
+3,Champions,330,12.42,18.54,919.15,50.18,303319.6,45.04
